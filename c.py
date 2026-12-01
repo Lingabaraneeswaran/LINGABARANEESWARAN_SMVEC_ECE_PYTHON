@@ -1,0 +1,8 @@
+a = int(input("enter the number"))
+b = int(input("enter the number"))
+print("ADD :",a+b)
+print("SUB :",a-b)
+print("DIV :",a/b)
+print("MUL :",a*b)
+print("MOL :",a%b)
+print("EX  :",a**b)
